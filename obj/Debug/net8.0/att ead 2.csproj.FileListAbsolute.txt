@@ -1,0 +1,14 @@
+C:\Users\452457624\Documents\att ead 2\bin\Debug\net8.0\att ead 2.exe
+C:\Users\452457624\Documents\att ead 2\bin\Debug\net8.0\att ead 2.deps.json
+C:\Users\452457624\Documents\att ead 2\bin\Debug\net8.0\att ead 2.runtimeconfig.json
+C:\Users\452457624\Documents\att ead 2\bin\Debug\net8.0\att ead 2.dll
+C:\Users\452457624\Documents\att ead 2\bin\Debug\net8.0\att ead 2.pdb
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.AssemblyInfoInputs.cache
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.AssemblyInfo.cs
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.csproj.CoreCompileInputs.cache
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.dll
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\refint\att ead 2.dll
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.pdb
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\att ead 2.genruntimeconfig.cache
+C:\Users\452457624\Documents\att ead 2\obj\Debug\net8.0\ref\att ead 2.dll
